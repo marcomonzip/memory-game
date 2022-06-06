@@ -1,21 +1,23 @@
 html {
-  background: url("https://i2.wp.com/www.outrightgeekery.com/wp-content/uploads/2016/04/Top-5-Civil-War-Moments-Splash.jpg") no-repeat;
-  background-size: cover;
+  background: url("./img/heroes.webp") no-repeat;
+  background-size: fill;
+  background-position: center;
   font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
 #memory_board {
   background:rgba(92, 92, 92, 0.8);
-	width:800px;
-	height:540px;
-	padding:50px;
-  border-radius: 20px;
+  border-radius: 8px;
   box-shadow: inset 0px 0px 20px -6px rgba(97,89,97,1);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
 }
 
 .card .back {
   background-color: rgb(134, 134, 134);
-  background-image: url("https://cdn3.iconfinder.com/data/icons/human-behaviour-and-situations-part-1/400/Popular-19-512.png");
+  background-image: url("./img/hero-placeholder.webp");
   background-size: contain;
 	width:71px;
 	height:71px;
@@ -51,6 +53,7 @@ html {
   height: 200px;
   padding: 20px;
   padding-top: 0;
+  margin-left: 10px
 }
 
 /*.container {
@@ -84,6 +87,7 @@ p {
 #table {
   display: flex;
   justify-content: center;
+  margin-top: 20px;
 }
 
 .back, .front {
