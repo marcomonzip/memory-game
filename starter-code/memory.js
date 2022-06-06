@@ -101,6 +101,7 @@ ggSound.src = "audio/smoke-weed.mp3";
 ggSound.loop = true;
 startSound.src = "audio/wonder-woman.mp3";
 startSound.loop = true;
+startSound.autoplay = true;
 
 $(document).ready(function() {
   startSound.play();
